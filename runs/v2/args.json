@@ -1,0 +1,31 @@
+{
+  "stage": "attribute",
+  "datasets": [
+    "bace",
+    "bbbp",
+    "clintox",
+    "esol",
+    "lipo",
+    "sider_hepato",
+    "tox21_nr_ar",
+    "tox21_sr_mmp"
+  ],
+  "architectures": [
+    "gcn"
+  ],
+  "explainers": null,
+  "out": "runs/v2",
+  "data_root": "data",
+  "device": "cuda",
+  "epochs": 120,
+  "seed": 0,
+  "max_molecules": 600,
+  "random_orders": 8,
+  "curve_points": 20,
+  "greedy_max_atoms": 60,
+  "shard": 0,
+  "num_shards": 1,
+  "include_circular": false,
+  "overwrite": true
+}: true
+}

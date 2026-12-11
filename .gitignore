@@ -7,3 +7,5 @@ data/
 runs/*/models/
 runs/*/figures/
 *.egg-info/
+runs/*/models/
+runs/*/figures/
